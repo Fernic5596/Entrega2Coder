@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Servicio profesional de creación de CVs personalizados.">
+  <title>Servicio de Creación de CV — Profesional</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Tipos/Icons opcional -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="../css/styles.css">
+
+  <!-- Meta datos para redes -->
+  <meta name="theme-color" content="#004aad">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  
+  <header class="bg-primary text-white py-4">
+    <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+      <div class="d-flex align-items-center gap-3">
+        <img src="../assets/images.jpg" alt="Logo servicio CV" width="56" height="56" class="rounded" />
+        <div>
+          <h1 class="h4 mb-0">Creación Profesional de CV</h1>
+          <p class="mb-0 small opacity-75">CV + Carta de presentación + Preparación</p>
+        </div>
+      </div>
+
+      <nav aria-label="Menú principal">
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link text-white fw-bold" href="index.html" aria-current="page">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="servicios.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="formulario.html">Formulario</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="pregfrecuentes.html">Preguntas</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  
+  <main class="flex-grow-1">
+    <div class="container py-5">
+
+      
+      <section class="row align-items-center gap-4 mb-5">
+        <div class="col-lg-6">
+          <h2 class="display-6">Impulsa tu carrera con un CV profesional</h2>
+          <p class="lead">Servicios personalizados para que tu currículum destaque frente a otros postulantes. Plantillas modernas, optimización para ATS y consejos de entrevista.</p>
+          <a class="btn btn-dark btn-lg" href="formulario.html">Comenzar ahora</a>
+        </div>
+
+        <div class="col-lg-5">
+          <figure class="card shadow-sm overflow-hidden">
+            <img src="../assets/canva-currículum-vitae-cv-de-administración-simple-azul-dxG5Ij1sV8I.jpg" alt="Ejemplo de currículum profesional" class="img-fluid">
+            <figcaption class="p-3 small text-muted">Ejemplo de diseño de CV — adaptable a formato PDF</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Carrusel de ejemplos -->
+      <section class="mb-5">
+        <h3 class="mb-4 text-primary text-center">Ejemplos de CV creados</h3>
+        <div id="cvCarousel" class="carousel slide shadow rounded overflow-hidden" data-bs-ride="carousel">
+          
+          <!-- Indicadores -->
+          <div class="carousel-indicators">
+            <button type="button" data-bs-target="#cvCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#cvCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#cvCarousel" data-bs-slide-to="2"></button>
+          </div>
+
+          <!-- Imágenes -->
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="../assets/foto 1.jpg" class="d-block w-100" alt="Ejemplo de CV 1">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/foto 2.jpg" class="d-block w-100" alt="Ejemplo de CV 2">
+            </div>
+            <div class="carousel-item">
+              <img src="../assets/foto 3.jpg" class="d-block w-100" alt="Ejemplo de CV 3">
+            </div>
+          </div>
+
+          <!-- Controles -->
+          <button class="carousel-control-prev" type="button" data-bs-target="#cvCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#cvCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Planes -->
+      <section id="planes" class="mb-5">
+        <h3 class="mb-4 text-primary">Planes de servicio</h3>
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+          <article class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h4 class="card-title">Plan Básico</h4>
+                <ul class="list-unstyled mb-3">
+                  <li>• CV profesional (1 página)</li>
+                  <li>• Revisión ATS</li>
+                  <li>• Entrega en PDF + DOCX</li>
+                </ul>
+                <div class="mt-auto d-flex align-items-center justify-content-between">
+                  <span class="precio">$5.000</span>
+                  <a href="servicios.html" class="btn btn-outline-primary">Ver detalles</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="col">
+            <div class="card h-100 border-0 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h4 class="card-title">Plan Premium</h4>
+                <ul class="list-unstyled mb-3">
+                  <li>• CV + Carta de presentación</li>
+                  <li>• Optimización para LinkedIn</li>
+                  <li>• Mini-curso + mock interview</li>
+                </ul>
+                <div class="mt-auto d-flex align-items-center justify-content-between">
+                  <span class="precio">$10.000</span>
+                  <a href="servicios.html" class="btn btn-primary">Ver detalles</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Por qué elegirnos -->
+      <section class="mb-5">
+        <h3 class="mb-4 text-primary">Por qué elegirnos</h3>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="feature p-4 h-100 shadow-sm rounded">
+              <i class="fa-solid fa-briefcase fa-2x mb-3" aria-hidden="true"></i>
+              <h5>Experiencia</h5>
+              <p class="mb-0">Plantillas probadas y orientadas a resultados.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature p-4 h-100 shadow-sm rounded">
+              <i class="fa-solid fa-magnifying-glass fa-2x mb-3" aria-hidden="true"></i>
+              <h5>Optimización ATS</h5>
+              <p class="mb-0">Tu CV llegará a manos humanas y a sistemas automáticos.</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="feature p-4 h-100 shadow-sm rounded">
+              <i class="fa-solid fa-headset fa-2x mb-3" aria-hidden="true"></i>
+              <h5>Soporte</h5>
+              <p class="mb-0">Asesoramiento post-entrega por 7 días.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white py-4 mt-auto">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <small>© 2025 - Servicio de Creación de CV</small>
+      <div class="small">Contacto: <a href="f.fernandonicolas@gmail.com" class="link-light">f.fernandonicolas@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Script accesibilidad -->
+  <script>
+    (function () {
+      const links = document.querySelectorAll('a');
+      links.forEach(link => {
+        link.addEventListener('focus', () => link.classList.add('focused'));
+        link.addEventListener('blur',  () => link.classList.remove('focused'));
+      });
+    })();
+  </script>
+</body>
+</html>
+
